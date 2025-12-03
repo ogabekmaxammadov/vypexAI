@@ -9,7 +9,6 @@ interface TimelineCardProps {
 }
 
 const TimelineCard: React.FC<TimelineCardProps> = ({
-	id,
 	quarter,
 	title,
 	description,
